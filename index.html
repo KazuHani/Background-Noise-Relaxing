@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mix and match ambient sounds to create the perfect atmosphere for focus, sleep, or your next D&D session.">
+    <title>Background Noise / Music Ambience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/1f409.png" type="image/x-icon">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Hero -->
+        <div class="hero">
+            <h1 class="hero-title">
+                Design your<br>
+                <span class="gradient-text">atmosphere</span>.
+            </h1>
+            <p class="hero-subtitle">
+                Mix and match sounds to create the perfect background for your D&D session, study time, or deep sleep.
+            </p>
+        </div>
+
+        <!-- Sound Grid -->
+        <div id="sound-grid" class="sound-grid">
+            <!-- Cards injected by JS -->
+        </div>
+    </main>
+
+    <!-- Mobile Master Volume (Sticky Footer) -->
+    <div class="mobile-footer">
+        <div class="mobile-footer-inner">
+            <button id="mobile-mute-btn" class="mobile-mute-btn" aria-label="Toggle mute">
+                <i data-lucide="volume-2" id="mobile-mute-icon"></i>
+            </button>
+            <div class="mobile-vol-wrap">
+                <span class="mobile-vol-label">Master Volume</span>
+                <input type="range" id="mobile-master-slider" min="0" max="1" step="0.01" value="0.8" />
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
